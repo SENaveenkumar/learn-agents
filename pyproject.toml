@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Learn ReAct agents, MCP, and RAG step by step"
 readme = "README.md"
 authors = [
-    { name = "Naveenkumar S E"}
+    { name = "Nobody"}
 ]
 requires-python = ">=3.13"
 dependencies = [
