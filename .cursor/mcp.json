@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "todo": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "${workspaceFolder}",
+        "run",
+        "learn-todo-mcp"
+      ]
+    }
+  }
+}

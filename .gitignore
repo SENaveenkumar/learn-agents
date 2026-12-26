@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets — never commit API keys
+.env
+.env.local
+.env.*.local
+
+# User-uploaded RAG docs (keep folder + README)
+docs/*
+!docs/.gitkeep
+!docs/README.md
+
+# Local SQLite (todos) — only project-root /data, not rag/data samples
+/data/
+*.db
